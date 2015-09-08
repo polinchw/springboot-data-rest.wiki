@@ -1,5 +1,3 @@
-# Spring Boot Rest Application
-
 ## Display people in the database
 curl http://localhost:8080/people
 
