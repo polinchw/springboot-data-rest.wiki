@@ -1,4 +1,4 @@
-A simple Spring Boot application that uses Spring Data/Rest.  It also has a simple timer that prints out the names in the database.
+A simple Spring Boot application that uses Spring Data/Rest.  It also has a simple timer that prints out the names in the database.  Docker support is provided.
 
 ### Display people in the database
 curl http://localhost:8080/people
