@@ -11,3 +11,6 @@ http://localhost:8080/restPerson?lastName=Polinchak
 
 ### Adding a new order
 curl -i -X POST -H "Content-Type:application/json" -d '{ "orderInfo" : "test"}'l http://localhost:8080/orders
+
+### Displaying orders
+curl http://localhost:8080/orders
